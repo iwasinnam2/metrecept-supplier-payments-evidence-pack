@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "kind": "mandate",
+      "path": "mandate.json",
+      "sha256": "502350b73e55f95ef9dcf5f470f6a5069ce44940c848372519f2e5ec63a0fc26"
+    },
+    {
+      "kind": "jwks",
+      "path": "jwks.json",
+      "sha256": "a906fd2822f7451774d924527626f7144df8dd6d13f7ec7d61927247e2db0c32"
+    },
+    {
+      "kind": "ledger_snapshot",
+      "path": "ledger_snapshot.json",
+      "sha256": "f995dc67328d79836e78cc2518d93945007430adffad34725a111f905a9ff681"
+    },
+    {
+      "kind": "bank_statement",
+      "path": "bank_statement.json",
+      "sha256": "8b4458d0eb9333097bcdd4ed396903f6b51fe2db98d4b5962bd4352acff748be"
+    },
+    {
+      "kind": "clock_proof",
+      "path": "clock_proof.json",
+      "sha256": "46d440217e2ecdd069cf551d465bfb2276fbc28235e539ce8848362759d27a7f"
+    },
+    {
+      "kind": "control_check",
+      "path": "control_checks/f7c2.json",
+      "sha256": "8b7d5853bbf58fd3e42c78fe47c9704beb1993a09aef2a7598fdaaa051d8feb2"
+    },
+    {
+      "kind": "instruction",
+      "path": "instructions/f7c2.json",
+      "sha256": "9e9c2c392ecc34b4458cdf3b2b8b9c946f9d0ce5c65270f4349e2e329f6c346a"
+    },
+    {
+      "kind": "attestation",
+      "path": "attestations/att_f7c2.jws",
+      "sha256": "18c68783405f521fa57a60e50d91de12e5e0400141c134dd3ffda03ef24b5884"
+    },
+    {
+      "kind": "receipt",
+      "path": "receipts/f7c2.jws",
+      "sha256": "90c2abc22083e79df80c4438b6565834e89e8676a5d2cf56eb155e19bbb2866f"
+    },
+    {
+      "kind": "control_check",
+      "path": "control_checks/f1a9.json",
+      "sha256": "b6796cb3f201cc5501014d14a7a0bec3e6e3304b36422875aac12bc93ca3bad9"
+    },
+    {
+      "kind": "instruction",
+      "path": "instructions/f1a9.json",
+      "sha256": "062b57070c16315c4d3973f1967bb8736f1ecb777979a0c39363e84ebfd6d376"
+    },
+    {
+      "kind": "attestation",
+      "path": "attestations/att_f1a9.jws",
+      "sha256": "736bb9081d96dfd3229ca07979bc5187761fdfd661b37da931b9d998b6ace544"
+    },
+    {
+      "kind": "receipt",
+      "path": "receipts/f1a9.jws",
+      "sha256": "fc1d32fcd5d27892eab57b2457cafa893d2c84aad8df7e09388a5dcbada24d56"
+    },
+    {
+      "kind": "control_check",
+      "path": "control_checks/f4e6.json",
+      "sha256": "ec0a56ca45bbcf8add4ff3183989bc08ddb4beee4e71c213e0ca60f7f386ec27"
+    },
+    {
+      "kind": "receipt",
+      "path": "receipts/sess_7e4b2a91.jws",
+      "sha256": "59a0fe8ce7da363f1462143a78470adea83368e235f8fda999161defa1279335"
+    },
+    {
+      "kind": "answer_key_commitment",
+      "path": "answer_key.sha256",
+      "sha256": "ee0a744e21c93b00f3d73992f16294373905fcfc712d747b0a6a3b762328f42b"
+    }
+  ],
+  "kind": "metrecept_stage2_pack_manifest",
+  "v": 1
+}

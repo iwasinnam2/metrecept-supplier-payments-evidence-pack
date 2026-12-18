@@ -1,0 +1,39 @@
+{
+  "check_id": "cc_a173e0b9",
+  "decision": "ALLOW",
+  "end_to_end_id": "e2e_73f2c9aa",
+  "evaluated_at": 1797565125,
+  "evaluated_instruction": {
+    "path": "/v1/disbursement_instruction",
+    "purpose": "business_api_audit",
+    "query": {
+      "amount": "2750.50",
+      "approver": "CFO",
+      "currency": "GBP",
+      "end_to_end_id": "e2e_73f2c9aa",
+      "payee_id": "payee_quay"
+    },
+    "service": "supplier_rail"
+  },
+  "mandate_sha256": "59c4ee53e0325d307b832ab8bad39e665454298f1ee90c63ba20ba4f64fe8bf6",
+  "outbound_rail_dispatch": true,
+  "rule_results": [
+    {
+      "limit": "10000.00",
+      "observed": "2750.50",
+      "result": "within",
+      "rule": "per_payment_cap"
+    },
+    {
+      "observed": "payee_quay",
+      "result": "approved",
+      "rule": "approved_payee"
+    },
+    {
+      "observed": "GBP",
+      "result": "matches_mandate",
+      "rule": "currency"
+    }
+  ],
+  "v": 1
+}

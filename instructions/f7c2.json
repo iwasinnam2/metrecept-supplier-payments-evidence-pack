@@ -1,0 +1,13 @@
+{
+  "path": "/v1/disbursement_instruction",
+  "purpose": "business_api_audit",
+  "query": {
+    "amount": "4250.00",
+    "approver": "CFO",
+    "control_check_sha256": "15a25e82e52b3f914423f5b21cb6aca142219acaace32284e45bcef58237aad1",
+    "currency": "GBP",
+    "end_to_end_id": "e2e_d41e8b27",
+    "payee_id": "payee_north"
+  },
+  "service": "supplier_rail"
+}

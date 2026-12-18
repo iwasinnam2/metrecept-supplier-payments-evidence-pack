@@ -1,0 +1,259 @@
+{
+  "commitment": {
+    "attestations": [
+      {
+        "bytes": 1202,
+        "calendar": "https://alice.btc.calendar.opentimestamps.org",
+        "calendar_raw_b64": "8AjZsCtJcWe6TgjwEC/N+zVa+AN+1KK2fM136F8I8SCMo4VUf/ORRMVYXolHVc2VnFRiDIpB5+PWUrks0w9U/wjwILSZlkq/NhjjiqmY62T9DSEbcbu0v5bTYSrQtW60NSXvCPAgtedrsJYPqFJx+wbPPLNUjLr3WnhRroc/hRwPjPO4S0QI8QRrJKq/8AiGtOvCU/fmiQCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+        "http_status": 200,
+        "ots_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEITm87E05mLMpym6skrOPm9KeUJjwWSpF7L0TUrHb7BRrwCNmwK0lxZ7pOCPAQL837NVr4A37UorZ8zXfoXwjxIIyjhVR/85FExVheiUdVzZWcVGIMikHn49ZSuSzTD1T/CPAgtJmWSr82GOOKqZjrZP0NIRtxu7S/ltNhKtC1brQ1Je8I8CC152uwlg+oUnH7Bs88s1SMuvdaeFGuhz+FHA+M87hLRAjxBGskqr/wCIa068JT9+aJ/wCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3JnCPAgGmEfe5XZokOJg1auLo5ugkwtzkowUCW4fse3rZ5vhrgI8CDckO3UuhFWydVSYeg4Qh9alnTWu9NQgCV72Coyy4829QjwIJMFHNB83Sxcg+qR1hQBIyRpeKRoatQ7fQMvqr5YSyBwCPEgf3/yufjmjJXyMyZzO5ueZGPSLA4FLzd1e0BegfdmkG0I8CA+H3gzprIzA4JLWyR+liWOWetKbURfVRKa+PQCGbA/ywjwIJW9dn812dUGWMuVg/fRdBtbfkecCE687X78FDPQ1ICuCPAg5lswVsdl7/yoczpQtYTZ9xIJhPH3V/KNNTI21TlUPPII8SD8C3PU8MKDpXcSHo779O7lW/7WufOAhiG+jrj8fM3IVwjxIJ3Gw2V++DC2iODDuPWoZA5BkX4rFxHNybm8qCnaE8IBCPEgAX3g2833ASQz6dryxS/efvqTDKyjrRkXFE7uxu6EUjUI8SC+dCLegY7Uj6wCCs4xJ9aMCJiuwAqj+DLle4Tq6C54fQjwIN6fkXIkqRCqqTmqpHKUZdcj3k2ZTEZ6E7raeZqW2zdUCPFZAQAAAAGg2w5pwqdq0H76EcdCt7JdIJeEgLScON15T7FMzeRMWAAAAAAA/v///wJrhwIAAAAAABYAFJUykdd1NDH0ylCD48sumkgqgwc6AAAAAAAAAAAiaiDwBJL2DgAICPEgqXAXfBOiIZGe1Xr4JkxtVu0Sk3+jaSvrCIOt905SMQsICPEgnmRrGUpYjRcWfCMCtLhnUSNHyobk17UIRuFfWwQDjosICPAgQ4IPguCYCv8vhdMY3Hg7cAGQRzdeyoLiqolesRQAPbEICPAgt+O2x7yQyc7jj7s8qX7t18vJmcXqvYj18W6OywW22tEICPAgll3IHs2375dJ4PIUvQ9jc9BXAosyEJwiJnMIBax9m20ICPAgtsX88e8KpOhYzFwEo9k8U+JyhZ/4BXzGQ2di5cSh5GEICPAgDAcn/XUwTl8h6C8WU+QO+hpoRHI8NBuHKi2IJcf6WekICPAgIl5OG/FQZ+5Pjx9ojXiuYJxi0JJRe/tNdpT6h8LFEKgICPEgMmaWVLA5iuD9W9nKDF0rGaJUeWY06eZ/FhIveSVmf4IICPAg85Q7Nx4sS7Haa7b+H64cpMhikJDhHR/UPl5GgsTZpHEICPEgoJhAUfW6eqeJwopzuEFfFIx8i3hskVxc2pBrX9olBE8ICAAFiJYNc9cZAQOT7Ts="
+      },
+      {
+        "bytes": 1235,
+        "calendar": "https://bob.btc.calendar.opentimestamps.org",
+        "calendar_raw_b64": "8AgHINM79trTKgjxIDYlxRdfZ7JM4MW61T/eQR2L/fDJB0wH06HhQwWXk0RbCPAQGMdBOfMyeRbJdFiqsBec6AjwIOEaI2zdX7ArqIuscxEypo1hYyRjCfiQ3mB8E+6RU6YzCPAgA5J5WPHJaobGh/kLWHCdXJ7gPAUeEurVDhXyWuCEFdoI8QRrJKrB8Ahb8mow0EviPQCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+        "http_status": 200,
+        "ots_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEITm87E05mLMpym6skrOPm9KeUJjwWSpF7L0TUrHb7BRrwCAcg0zv22tMqCPEgNiXFF19nskzgxbrVP95BHYv98MkHTAfToeFDBZeTRFsI8BAYx0E58zJ5Fsl0WKqwF5zoCPAg4RojbN1fsCuoi6xzETKmjWFjJGMJ+JDeYHwT7pFTpjMI8CADknlY8clqhsaH+QtYcJ1cnuA8BR4S6tUOFfJa4IQV2gjxBGskqsHwCFvyajDQS+I9/wCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZwjxIGaE5ZJrVQI+y3DFdGtx7TLzdN23oL2SOj4G1YfEePHHCPEgNcK0FxHSrcHtXJFBzPHtuJWwzDRYwu4Cx0iqBctGmUsI8CCCj1Dp9iNyrF8SO2iyoDgPE5RCe8WkYqjJbrgKAA1qZgjxIByX+8/9J3mBZbzvQXOBFtF3wPo8c+BTS0e/SclurBBoCPEgVaQQVdnbsPAx0e4diZGxsbU/tiGQ8z779jQg6d5CQlsI8CAlSuqZZE0+e49qEJBYs3qbOtLZdDARABlcYQOCdnlImAjxIPiYzt222cP0iE9A+ITfyW5VN5RDoiAIymKdaPSAd6gmCPEgJqIDpFEvFHD/F5PW0zRIMs2ft6C1P9K1tXA+wBKNWW0I8CCUu+8iQl4o27Ph+Pl3GW4tzXRrntwCHsQoTZCi0kxLNwjwIHS1MYxLIgG9pm70jAYOg5M7OQXenGif0jU5TCugBw2ECPEgnrxwg5GbO3qoRTQ65FIoXNydUZFQljzG1Gq560Zk698I8CBY3UOYivRaSZBHMS4nnJhg0UQbaRVWPMxhwX2JANgaGgjxICUekLo/6vFGuVvZZfP5GivZ5k9obl0nb2TL4TBBH1vVCPFZAQAAAAEXpooDZ3YKDFVjC4SLJTwva4o03whbn7YWc42HIkpoCAAAAAAA/v///wJSNgAAAAAAABYAFCZYnbQvPbSvQ6Gid94j/QVJKSMKAAAAAAAAAAAiaiDwBJL2DgAICPEgcyVSlIYd1bevxvSmHfpZFwt5R4M9oxYowJS0CFhBQEoICPEghGbF1XjIeQBBvOQGnWMwnN564j4QiRmysIlQFpfPRqQICPEgAyP2YKGbC6xnv2StYZkJ8CJ4rV/OA4Rwc2I80RruAQkICPEgXScjitTnDy94ZDhWi83Zs39CAbFrn1EbJ6RTvR1ypO0ICPEgoWFcdCKQE1YHu3XVQbUR3oOTlHar5+Kq9dIoiVDhVFIICPEgUopxSkuLlyaNaaWgoG20TWUOnJgaMkX+wvpIHF3TnIwICPEg6AICMbBtNuAjt0IEtFTcanU2IU/kq6UYf5UFsHSgYpUICPEg44EZZUcKRVuYCIgeQ7hKNrkuNHQP8EBI0615mYttmdkICPAgqs0lYzwmg/ob4fswN7UmYLCVQYp05eYyCl9C3Y+j6SMICPAgW3+WyI9Sej1djG6Me3nQoZp2W0e32LgCPbaY8pB7QFgICPAgHktwQYwOUPLbBVwYDXv+eEAzdTQdbyF8LmMRxzRgdssICAAFiJYNc9cZAQOT7Ts="
+      },
+      {
+        "bytes": 1256,
+        "calendar": "https://finney.calendar.eternitywall.com",
+        "calendar_raw_b64": "8BDrPtpLaJXoo4cblTtOdz/2CPEgyzBr9symDhFTCiBk/WacnR9BoW4/vNmbUazFvoCZVPAI8SBgLrUOPAw0DRZfb/owVM6jvdMsgcXyjce2VVneFPG+uAjxBGskqsHwCE2hrFNFJZg7AIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t",
+        "http_status": 200,
+        "ots_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEITm87E05mLMpym6skrOPm9KeUJjwWSpF7L0TUrHb7BRrwEOs+2ktoleijhxuVO053P/YI8SDLMGv2zKYOEVMKIGT9ZpydH0Ghbj+82ZtRrMW+gJlU8AjxIGAutQ48DDQNFl9v+jBUzqO90yyBxfKNx7ZVWd4U8b64CPEEaySqwfAITaGsU0UlmDv/AIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29tCPEg/Db1ntsTL0sz1tzlI8zWNtNB6169lAdmOw7YukRqnu0I8SC16y5mxW/ZmwSDG5Bz+WG3tqfNXE5/1d0TcsVYZ1DEQQjwIJsCWSRQLzyTzG60Il1FmFxIElYpeOaMxPjle6eJXEZ5CPAgD31kC3JPyogHNc/Mw1ysC6G6cGmC1/NEkSr1a8ZAA04I8CBTQgGHri/kFQTfuS4IZCB6OT+feZtwnhBt5ByPTtXsrAjwIB3rfAWQq3yZD7SD+Nk4tk7driIAVT164654g9Ar6AHbCPAgoSnlGSI0/N0fOJsr0ws94VEIytAnY62UkLuOLuMMxvoI8CAiqKkYai2nmMVfOgGKzdRn5LeqQ1qZVbPgf1+S/Ce+1gjwIBuxn2mys14eeF5oV5DRBPhnGFkXKbNVOB5lnoTc+5tHCPEgGqPCgyguNUtQyyqXk6RELIxzxQmIYCi+ZzDjR+qZQHQI8SAzu8Yy7qYoBRZBpDW+MfAk+A6nGM80h4AcpjtzsyEb1wjxIIQ5n6uVVZnofpf1rTYpkVwcijIlDaBPxQVjK1rbf9ycCPEgWZOIIKztl1q9A2pEHVQEPQU1eUQ13tvVDYJVzlo5jbcI8CCTPRx3X5gWItBgpfNUCU7Pf6GMUBdN1XzRllModgKNDgjxIH2+kDebqO4J7LLgJ3+olZF5XUllGScnsYfxeX7m8xacCPFZAQAAAAGBtuvG8DLdT8pMHabpe5JwfXAw7zh23dZKIUHROSMPRwAAAAAA/v///wLQ3ggAAAAAABYAFAugTUnssOXRdbDqQNW/0v7gXtPMAAAAAAAAAAAiaiDwBJL2DgAICPEgjLjy+WRq9rH3m6dqbXoYbz17kDGIbSoHTG7blFpNxw0ICPEgTkiV7b/N+jktqtGRU1KGbdFpw87VsCCi01I4uxLsif4ICPEgpb8+TNvGiXOCq3sVAwOOlM+jn41NsdLnzx0/0f4o7FAICPEgh3vCY6tqt363V9q+vWo0DdOqAEREtpk+7uTWea454Q4ICPAgpnfamRiXnPPnSW7iBD8fr3w4DvweHmj2pgaoHiplUZUICPAgpVRZeTXhfnVK9xuYscNbW04sN27rN13pOFn3e5wMk+oICPAgoh9AB+KyDnXBxCzaJp6iARQ1eqVWGnGSmcWrliDjMrAICPEgB9INs7SUFRqDV+yCG/IOqZMPr5X0YaotfxT6yMlCdNsICPEgMmaWVLA5iuD9W9nKDF0rGaJUeWY06eZ/FhIveSVmf4IICPAg85Q7Nx4sS7Haa7b+H64cpMhikJDhHR/UPl5GgsTZpHEICPEgoJhAUfW6eqeJwopzuEFfFIx8i3hskVxc2pBrX9olBE8ICAAFiJYNc9cZAQOT7Ts="
+      }
+    ],
+    "digest_sha256": "4e6f3b134e662cca729bab24ace3e6f4a794263c164a917b2f44d4ac76fb051a",
+    "method": "opentimestamps",
+    "note": "All three calendars returned Bitcoin block-header attestations for block 980627. The detached digest remains the slot root. The pack's offline verifier checks container integrity but does not parse the timestamp path; validate it with the OpenTimestamps client and the corresponding Bitcoin block header.",
+    "status": "bitcoin",
+    "bitcoin": {
+      "attested_time_unix": 1797567050,
+      "attestations": [
+        "BitcoinBlockHeaderAttestation(980627)",
+        "BitcoinBlockHeaderAttestation(980627)",
+        "BitcoinBlockHeaderAttestation(980627)"
+      ],
+      "block_hash": "00000000000000000002111838fdd8c26f264913bb0a8cd17ad65853fc7ca5ab",
+      "block_height": 980627,
+      "block_merkle_root": "47953c2ebd8372fcaebc35720162301e95358a98f02b9c650073781daa66af55",
+      "verified_against_block_header": true
+    }
+  },
+  "external_leaf_domain": "metrecept-clock-external-leaf/v1",
+  "inclusions": [
+    {
+      "index": 0,
+      "leaf_count": 8,
+      "leaf_sha256": "3932a8d271983b3f0688e5c28000eb8777691dfecc694e8d98e5ec6c0c0321db",
+      "leaf_type": "external",
+      "proof": [
+        {
+          "hash": "949d9576f1f0676fda11c69e9f553e6cbe1d02fb1c52c81730c490954519a8ac",
+          "side": "R"
+        },
+        {
+          "hash": "333bab893d3fc982c57f3725e6b5cb99523eb982880315f937698cf5504fa42d",
+          "side": "R"
+        },
+        {
+          "hash": "661e8b1645e257d2467a0390601f3c311aac7ac775089f84fdee9995e240689c",
+          "side": "R"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "leaf_count": 8,
+      "leaf_sha256": "5ce9ad9c81abd7ebc1f25bf5bb96e902b9a4bd476e07436653a5dcb3f4c97379",
+      "leaf_type": "receipt_signature",
+      "proof": [
+        {
+          "hash": "da9601a4933fd6ba9b8622bc1915cc0ce94a704cc39c3fe0207f9c4b30eea1a1",
+          "side": "L"
+        },
+        {
+          "hash": "333bab893d3fc982c57f3725e6b5cb99523eb982880315f937698cf5504fa42d",
+          "side": "R"
+        },
+        {
+          "hash": "661e8b1645e257d2467a0390601f3c311aac7ac775089f84fdee9995e240689c",
+          "side": "R"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "leaf_count": 8,
+      "leaf_sha256": "c68bbfd181e319338ffb54bf4e1a45b42b61c56207d6d6bfb6f9208887a2f550",
+      "leaf_type": "external",
+      "proof": [
+        {
+          "hash": "85f3ebf5869b56c9939225aaf186d7de4392d828a0f71a85e99ffe612ed35087",
+          "side": "R"
+        },
+        {
+          "hash": "fde7e9cadb3bbf19aff28d0b2f13ce27ee741989d14dbe212276575ab4b60323",
+          "side": "L"
+        },
+        {
+          "hash": "661e8b1645e257d2467a0390601f3c311aac7ac775089f84fdee9995e240689c",
+          "side": "R"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "leaf_count": 8,
+      "leaf_sha256": "03132a2f4bf65c5d4c7e870fbb5b18e9f3308aff738093be0aa7ac965380b505",
+      "leaf_type": "receipt_signature",
+      "proof": [
+        {
+          "hash": "afe1090f0160c14c4484270b2b935ec78abde63d03d531df268aed630cda68e4",
+          "side": "L"
+        },
+        {
+          "hash": "fde7e9cadb3bbf19aff28d0b2f13ce27ee741989d14dbe212276575ab4b60323",
+          "side": "L"
+        },
+        {
+          "hash": "661e8b1645e257d2467a0390601f3c311aac7ac775089f84fdee9995e240689c",
+          "side": "R"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "leaf_count": 8,
+      "leaf_sha256": "d87a8d431911265e4297c95dc3c5504d6fb40e7045715ce52ef35e7237f94272",
+      "leaf_type": "external",
+      "proof": [
+        {
+          "hash": "7f2348067ad7684598b0bf6addf5bac15861d258824889d2b794d4b6a7d4e8cb",
+          "side": "R"
+        },
+        {
+          "hash": "3be06b2b6d903ae14cbab6fe30d32aa93f5639cf9e7a4ee9f96fa0d9314aa0e9",
+          "side": "R"
+        },
+        {
+          "hash": "7a83445956284ba851493ac1756d9ef514473537da96d25ff94205c732b68da6",
+          "side": "L"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "leaf_count": 8,
+      "leaf_sha256": "9f5191eabedadcb65912dac244f9ccd4eedaed01b484ca2dd18c65b100eec3c8",
+      "leaf_type": "external",
+      "proof": [
+        {
+          "hash": "536a64df5d4040dbd36de80312698e7b89a4cd4df16becea7735efd8cdd979b4",
+          "side": "L"
+        },
+        {
+          "hash": "3be06b2b6d903ae14cbab6fe30d32aa93f5639cf9e7a4ee9f96fa0d9314aa0e9",
+          "side": "R"
+        },
+        {
+          "hash": "7a83445956284ba851493ac1756d9ef514473537da96d25ff94205c732b68da6",
+          "side": "L"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "leaf_count": 8,
+      "leaf_sha256": "b2f1874ce929b734666213f2f9aad37df1e0b0363725a1498ad1861d856d2e93",
+      "leaf_type": "receipt_signature",
+      "proof": [
+        {
+          "hash": "42084e0fe91f83eacdd7711435c5af56f5a0b319d2691a67383a3cb5c9a53b55",
+          "side": "R"
+        },
+        {
+          "hash": "3f21f7294eac37bb10b1b75b7cf1e6e72fbfc9dcca5253d11f966096d357c51b",
+          "side": "L"
+        },
+        {
+          "hash": "7a83445956284ba851493ac1756d9ef514473537da96d25ff94205c732b68da6",
+          "side": "L"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "leaf_count": 8,
+      "leaf_sha256": "b92ef868fa0032da34f02d302b93a260be50a97c47eeeaf2506c102283edcd96",
+      "leaf_type": "receipt_signature",
+      "proof": [
+        {
+          "hash": "c0e9c20f4b9bda9f5223cf2db4cc2b77f3cbedaa46bf04c896fc7431cf894d9d",
+          "side": "L"
+        },
+        {
+          "hash": "3f21f7294eac37bb10b1b75b7cf1e6e72fbfc9dcca5253d11f966096d357c51b",
+          "side": "L"
+        },
+        {
+          "hash": "7a83445956284ba851493ac1756d9ef514473537da96d25ff94205c732b68da6",
+          "side": "L"
+        }
+      ]
+    }
+  ],
+  "kind": "metrecept_stage2_clock_proof",
+  "note": "Metadata fields are claims; the root is recomputed from the leaf list and compared with the claims, the commitment digest and the embedded OTS root bytes. The containers carry Bitcoin block-header attestations for block 980627, but offline verification does not parse an OpenTimestamps timestamp path; confirm the block header with the standard OpenTimestamps client.",
+  "ots_files": [
+    {
+      "bytes": 1202,
+      "calendar": "https://alice.btc.calendar.opentimestamps.org",
+      "file": "clock_slot.ots",
+      "ots_sha256": "e98bce285b02ac82b07d0e3013034c799b4d4213cf16b093c037c9f21071b7bd"
+    },
+    {
+      "bytes": 1235,
+      "calendar": "https://bob.btc.calendar.opentimestamps.org",
+      "file": "clock_slot_1.ots",
+      "ots_sha256": "26eef0bb6ec5114d0da76872f2588f74f0a3ae27d550176fbc93d57c7c6af44a"
+    },
+    {
+      "bytes": 1256,
+      "calendar": "https://finney.calendar.eternitywall.com",
+      "file": "clock_slot_2.ots",
+      "ots_sha256": "a8a607ee6aa91c43e6669021c7a970792f8099e0c12860c766b06b7915ad965a"
+    }
+  ],
+  "slot": "20261218T03Z",
+  "slot_metadata": {
+    "external_leaf_algo": "sha256('metrecept-clock-external-leaf/v1' || digest32)",
+    "external_leaf_count": 4,
+    "external_leaves": [
+      "3932a8d271983b3f0688e5c28000eb8777691dfecc694e8d98e5ec6c0c0321db",
+      "c68bbfd181e319338ffb54bf4e1a45b42b61c56207d6d6bfb6f9208887a2f550",
+      "d87a8d431911265e4297c95dc3c5504d6fb40e7045715ce52ef35e7237f94272",
+      "9f5191eabedadcb65912dac244f9ccd4eedaed01b484ca2dd18c65b100eec3c8"
+    ],
+    "leaf_algo": "sha256(ed25519_sig)",
+    "leaf_count": 8,
+    "leaves": [
+      "3932a8d271983b3f0688e5c28000eb8777691dfecc694e8d98e5ec6c0c0321db",
+      "5ce9ad9c81abd7ebc1f25bf5bb96e902b9a4bd476e07436653a5dcb3f4c97379",
+      "c68bbfd181e319338ffb54bf4e1a45b42b61c56207d6d6bfb6f9208887a2f550",
+      "03132a2f4bf65c5d4c7e870fbb5b18e9f3308aff738093be0aa7ac965380b505",
+      "d87a8d431911265e4297c95dc3c5504d6fb40e7045715ce52ef35e7237f94272",
+      "9f5191eabedadcb65912dac244f9ccd4eedaed01b484ca2dd18c65b100eec3c8",
+      "b2f1874ce929b734666213f2f9aad37df1e0b0363725a1498ad1861d856d2e93",
+      "b92ef868fa0032da34f02d302b93a260be50a97c47eeeaf2506c102283edcd96"
+    ],
+    "root_sha256": "4e6f3b134e662cca729bab24ace3e6f4a794263c164a917b2f44d4ac76fb051a",
+    "sealed_at": 1797565147,
+    "slot": "20261218T03Z",
+    "slot_end_unix": 1797566400,
+    "slot_start_unix": 1797562800,
+    "status": "committed",
+    "tree_algo": "rfc6962-sha256"
+  },
+  "v": 1
+}

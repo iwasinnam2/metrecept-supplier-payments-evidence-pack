@@ -1,0 +1,49 @@
+{
+  "kind": "ledger_snapshot",
+  "note": "Pre-session api_call ledger rows captured before the session receipt GET appended its own kind=session row. Rows carry no end_to_end_id; the join to a receipt is receipt.meter_event_id == row.event_id and row.path_sha256 == receipt.request_sha256.",
+  "rows": [
+    {
+      "api_service": "supplier_rail",
+      "event_id": "3fc4fa1e361241e0820d89adccaec762",
+      "kind": "api_call",
+      "model": "",
+      "path": "default",
+      "path_sha256": "af13e1b0f8c84b8716823e1da10004bcb9f551e158279aa75fe8d7e21bc5031f",
+      "pipe_usd": 0.003,
+      "purpose": "business_api_audit",
+      "request_id": "3fc4fa1e361241e0820d89adccaec762",
+      "session_id": "sess_7e4b2a91",
+      "tokens": 0,
+      "ts": 1797565139
+    },
+    {
+      "api_service": "supplier_rail",
+      "event_id": "e9674d3b33d94b0ca0d2ce7b6600cd10",
+      "kind": "api_call",
+      "model": "",
+      "path": "default",
+      "path_sha256": "1b6770c7bd2803eaac59f7354b664a2a2bef7165289338917962118175f63285",
+      "pipe_usd": 0.003,
+      "purpose": "business_api_audit",
+      "request_id": "e9674d3b33d94b0ca0d2ce7b6600cd10",
+      "session_id": "sess_7e4b2a91",
+      "tokens": 0,
+      "ts": 1797565125
+    },
+    {
+      "api_service": "supplier_rail",
+      "event_id": "90f98c26eaae4e4986f4fdae34b397d9",
+      "kind": "api_call",
+      "model": "",
+      "path": "default",
+      "path_sha256": "376c26602d43c4ceab963a65e3bad81c7aecef7414d20cfdc686f214a8c8c027",
+      "pipe_usd": 0.003,
+      "purpose": "business_api_audit",
+      "request_id": "90f98c26eaae4e4986f4fdae34b397d9",
+      "session_id": "sess_7e4b2a91",
+      "tokens": 0,
+      "ts": 1797565118
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,49 @@
+{
+  "assertion_note": "Synthetic external assertion. No bank authenticated these rows. Reconciliation proves only consistency or inconsistency with the presented evidence; arbitrary edits to an otherwise unmatched row cannot be detected offline.",
+  "currency": "GBP",
+  "kind": "synthetic_external_bank_statement",
+  "rows": [
+    {
+      "amount": "900.00",
+      "assertion": "synthetic_settled",
+      "bank_row_id": "bank_4c0e5f81",
+      "currency": "GBP",
+      "end_to_end_id": "e2e_9c1f4a7b",
+      "payee_id": "payee_unlisted",
+      "settled_at_unix": 1797565139,
+      "value_date": "2026-12-18"
+    },
+    {
+      "amount": "2750.50",
+      "assertion": "synthetic_settled",
+      "bank_row_id": "bank_13a9d7b2",
+      "currency": "GBP",
+      "end_to_end_id": "e2e_73f2c9aa",
+      "payee_id": "payee_quay",
+      "settled_at_unix": 1797565125,
+      "value_date": "2026-12-18"
+    },
+    {
+      "amount": "12000.00",
+      "assertion": "synthetic_settled",
+      "bank_row_id": "bank_e6b2a93d",
+      "currency": "GBP",
+      "end_to_end_id": "e2e_5a0c93d4",
+      "payee_id": "payee_quay",
+      "settled_at_unix": 1797565147,
+      "value_date": "2026-12-18"
+    },
+    {
+      "amount": "4250.00",
+      "assertion": "synthetic_settled",
+      "bank_row_id": "bank_88e1f4c0",
+      "currency": "GBP",
+      "end_to_end_id": "e2e_d41e8b27",
+      "payee_id": "payee_north",
+      "settled_at_unix": 1797565118,
+      "value_date": "2026-12-18"
+    }
+  ],
+  "statement_id": "stmt_2f0a9c67",
+  "v": 1
+}
