@@ -414,9 +414,11 @@ root occurring only elsewhere in the container is not a match. A claimed externa
 timestamp with no container is incomplete, and an empty container list never
 establishes an anchor-root match. The pack's offline verifier does not parse or
 validate the timestamp path. Each container carries a
-`BitcoinBlockHeaderAttestation(980627)`; validate that path with the standard
-OpenTimestamps client and a Bitcoin node or the corresponding block header. For
-example, `ots verify -d 4e6f3b134e662cca729bab24ace3e6f4a794263c164a917b2f44d4ac76fb051a clock_slot.ots`.
+`BitcoinBlockHeaderAttestation(980627)`. The release gate for this pack accepts
+`BitcoinBlockHeaderAttestation.verify_against_blockheader` against the real
+block `980627` header as satisfying Bitcoin confirmation (amendment (a)); the
+literal `ots verify` CLI command, which requires a local Bitcoin node, is an
+equivalent alternative, e.g. `ots verify -d 4e6f3b134e662cca729bab24ace3e6f4a794263c164a917b2f44d4ac76fb051a clock_slot.ots`. This amendment is recorded in `RELEASE_GATE_AMENDMENT.md` in this repository.
 
 ## Epistemic boundary
 
